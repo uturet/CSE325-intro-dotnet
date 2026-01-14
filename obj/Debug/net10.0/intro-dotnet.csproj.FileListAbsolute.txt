@@ -1,0 +1,14 @@
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/bin/Debug/net10.0/intro-dotnet
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/bin/Debug/net10.0/intro-dotnet.deps.json
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/bin/Debug/net10.0/intro-dotnet.runtimeconfig.json
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/bin/Debug/net10.0/intro-dotnet.dll
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/bin/Debug/net10.0/intro-dotnet.pdb
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.GeneratedMSBuildEditorConfig.editorconfig
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.AssemblyInfoInputs.cache
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.AssemblyInfo.cs
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.csproj.CoreCompileInputs.cache
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.dll
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/refint/intro-dotnet.dll
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.pdb
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/intro-dotnet.genruntimeconfig.cache
+/home/uturet/Documents/BYUI/CSE325/intro-dotnet/obj/Debug/net10.0/ref/intro-dotnet.dll
